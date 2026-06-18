@@ -1,1 +1,2 @@
-"This is branch2 conflicting change" 
+This is branch1 change
+This is branch2 conflicting change
